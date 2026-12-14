@@ -1,0 +1,1204 @@
+{
+  "categories": [
+    {
+      "name": "Pizza",
+      "slug": "pizza",
+      "image": "/food/pizza.jpg"
+    },
+    {
+      "name": "Burgers",
+      "slug": "burgers",
+      "image": "/food/cheeseburger.jpg"
+    },
+    {
+      "name": "Biryani",
+      "slug": "biryani",
+      "image": "/food/biryani.jpg"
+    },
+    {
+      "name": "North Indian",
+      "slug": "north-indian",
+      "image": "/food/paneer.jpg"
+    },
+    {
+      "name": "South Indian",
+      "slug": "south-indian",
+      "image": "/food/dosa.jpg"
+    },
+    {
+      "name": "Chinese",
+      "slug": "chinese",
+      "image": "/food/noodles.jpg"
+    },
+    {
+      "name": "Momos",
+      "slug": "momos",
+      "image": "/food/spicyMomos.jpg"
+    },
+    {
+      "name": "Rolls",
+      "slug": "rolls",
+      "image": "/food/rolls.jpg"
+    },
+    {
+      "name": "Pasta",
+      "slug": "pasta",
+      "image": "/food/pasta.jpg"
+    },
+    {
+      "name": "Desserts",
+      "slug": "desserts",
+      "image": "/food/dessert.jpg"
+    },
+    {
+      "name": "Beverages",
+      "slug": "beverages",
+      "image": "/food/coffee.jpg"
+    },
+    {
+      "name": "Healthy food",
+      "slug": "healthy",
+      "image": "/food/greens.jpg"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "The Crust Club",
+      "slug": "crust-club",
+      "description": "Hand-stretched pizzas and comforting pasta from a neighbourhood Italian kitchen.",
+      "image": "/food/pizza.jpg",
+      "area": "Indiranagar",
+      "rating": 4.8,
+      "eta": 32,
+      "active": true
+    },
+    {
+      "name": "Stackhouse",
+      "slug": "stackhouse",
+      "description": "Griddled burgers, toasted buns and the good kind of messy.",
+      "image": "/food/burger.jpg",
+      "area": "Koramangala",
+      "rating": 4.7,
+      "eta": 25,
+      "active": true
+    },
+    {
+      "name": "Dum & Co.",
+      "slug": "dum-co",
+      "description": "Slow-cooked biryanis, fragrant basmati and North Indian favourites.",
+      "image": "/food/chickenRice.jpg",
+      "area": "Domlur",
+      "rating": 4.7,
+      "eta": 37,
+      "active": true
+    },
+    {
+      "name": "Banana Leaf Kitchen",
+      "slug": "banana-leaf",
+      "description": "Crisp dosas, soft idlis and South Indian staples made fresh.",
+      "image": "/food/dosa.jpg",
+      "area": "Jayanagar",
+      "rating": 4.6,
+      "eta": 28,
+      "active": true
+    },
+    {
+      "name": "High Street Wok",
+      "slug": "high-street-wok",
+      "description": "Big-flavour wok classics and dumplings with a little heat.",
+      "image": "/food/noodles.jpg",
+      "area": "HSR Layout",
+      "rating": 4.6,
+      "eta": 30,
+      "active": true
+    },
+    {
+      "name": "The Roll Room",
+      "slug": "roll-room",
+      "description": "Street-style rolls and shawarmas wrapped to order.",
+      "image": "/food/rolls.jpg",
+      "area": "Frazer Town",
+      "rating": 4.5,
+      "eta": 24,
+      "active": true
+    },
+    {
+      "name": "Sugar & Steam",
+      "slug": "sugar-steam",
+      "description": "Coffee, coolers and something sweet for every kind of day.",
+      "image": "/food/dessert.jpg",
+      "area": "Indiranagar",
+      "rating": 4.6,
+      "eta": 23,
+      "active": true
+    },
+    {
+      "name": "Green Assembly",
+      "slug": "green-assembly",
+      "description": "Colourful bowls with fresh greens, grains and punchy dressings.",
+      "image": "/food/greens.jpg",
+      "area": "Koramangala",
+      "rating": 4.7,
+      "eta": 27,
+      "active": true
+    }
+  ],
+  "foods": [
+    {
+      "name": "Classic Margherita",
+      "slug": "classic-margherita",
+      "restaurant": "crust-club",
+      "category": "pizza",
+      "description": "San Marzano tomato, fior di latte and fragrant basil on a blistered crust.",
+      "image": "/food/pizza.jpg",
+      "price": 29900,
+      "originalPrice": 36900,
+      "veg": true,
+      "available": true,
+      "featured": true,
+      "bestseller": false,
+      "rating": 4.4,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra mozzarella",
+          "price": 4500
+        }
+      ]
+    },
+    {
+      "name": "Double Pepperoni Pizza",
+      "slug": "double-pepperoni-pizza",
+      "restaurant": "crust-club",
+      "category": "pizza",
+      "description": "Pepperoni, stretchy mozzarella and slow-cooked tomato sauce.",
+      "image": "/food/pepperoni.jpg",
+      "price": 44900,
+      "originalPrice": 51900,
+      "veg": false,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.5,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra mozzarella",
+          "price": 4500
+        }
+      ]
+    },
+    {
+      "name": "Garden Harvest Pizza",
+      "slug": "garden-harvest-pizza",
+      "restaurant": "crust-club",
+      "category": "pizza",
+      "description": "Bell peppers, sweet onions, olives and basil on a hand-stretched base.",
+      "image": "/food/pizza.jpg",
+      "price": 35900,
+      "originalPrice": 41900,
+      "veg": true,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.6000000000000005,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra mozzarella",
+          "price": 4500
+        }
+      ]
+    },
+    {
+      "name": "Hot Honey Chicken Pizza",
+      "slug": "hot-honey-chicken-pizza",
+      "restaurant": "crust-club",
+      "category": "pizza",
+      "description": "Roasted chicken, mozzarella, chilli flakes and a hot honey drizzle.",
+      "image": "/food/pepperoni.jpg",
+      "price": 42900,
+      "originalPrice": 49900,
+      "veg": false,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.7,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra mozzarella",
+          "price": 4500
+        }
+      ]
+    },
+    {
+      "name": "Double Smash Burger",
+      "slug": "double-smash-burger",
+      "restaurant": "stackhouse",
+      "category": "burgers",
+      "description": "Two seared chicken patties, melty cheese, pickles and house sauce.",
+      "image": "/food/cheeseburger.jpg",
+      "price": 27900,
+      "originalPrice": 34900,
+      "veg": false,
+      "available": true,
+      "featured": true,
+      "bestseller": true,
+      "rating": 4.800000000000001,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Aloo Crunch Burger",
+      "slug": "aloo-crunch-burger",
+      "restaurant": "stackhouse",
+      "category": "burgers",
+      "description": "Crisp spiced potato patty, green chutney mayo and shredded lettuce.",
+      "image": "/food/burger.jpg",
+      "price": 16900,
+      "originalPrice": 19900,
+      "veg": true,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.4,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Smoky BBQ Chicken Burger",
+      "slug": "smoky-bbq-chicken-burger",
+      "restaurant": "stackhouse",
+      "category": "burgers",
+      "description": "Grilled chicken, smoky BBQ glaze and tangy onion slaw in a toasted bun.",
+      "image": "/food/burger.jpg",
+      "price": 25900,
+      "originalPrice": 31900,
+      "veg": false,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.5,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Mushroom Melt Burger",
+      "slug": "mushroom-melt-burger",
+      "restaurant": "stackhouse",
+      "category": "burgers",
+      "description": "Roasted mushrooms, melted cheese and caramelised onion on brioche.",
+      "image": "/food/cheeseburger.jpg",
+      "price": 24900,
+      "originalPrice": 29900,
+      "veg": true,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.6000000000000005,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Hyderabadi Chicken Biryani",
+      "slug": "hyderabadi-chicken-biryani",
+      "restaurant": "dum-co",
+      "category": "biryani",
+      "description": "Layered dum-cooked basmati and spiced chicken with cucumber raita.",
+      "image": "/food/chickenRice.jpg",
+      "price": 32900,
+      "originalPrice": 39900,
+      "veg": false,
+      "available": true,
+      "featured": true,
+      "bestseller": true,
+      "rating": 4.7,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Paneer Dum Biryani",
+      "slug": "paneer-dum-biryani",
+      "restaurant": "dum-co",
+      "category": "biryani",
+      "description": "Fragrant rice, browned onions, grilled paneer and mint.",
+      "image": "/food/biryani.jpg",
+      "price": 27900,
+      "originalPrice": 33900,
+      "veg": true,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.800000000000001,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Kolkata Egg Biryani",
+      "slug": "kolkata-egg-biryani",
+      "restaurant": "dum-co",
+      "category": "biryani",
+      "description": "Aromatic basmati with boiled egg, saffron and a golden potato.",
+      "image": "/food/biryani.jpg",
+      "price": 25900,
+      "originalPrice": 30900,
+      "veg": false,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.4,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Mutton Dum Biryani",
+      "slug": "mutton-dum-biryani",
+      "restaurant": "dum-co",
+      "category": "biryani",
+      "description": "Tender slow-cooked mutton layered with saffron rice and fried onions.",
+      "image": "/food/chickenRice.jpg",
+      "price": 44900,
+      "originalPrice": 52900,
+      "veg": false,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.5,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Butter Chicken & Naan",
+      "slug": "butter-chicken-naan",
+      "restaurant": "dum-co",
+      "category": "north-indian",
+      "description": "Tandoori chicken in silky tomato gravy with two butter naans.",
+      "image": "/food/chickenCurry.jpg",
+      "price": 37900,
+      "originalPrice": 44900,
+      "veg": false,
+      "available": true,
+      "featured": true,
+      "bestseller": true,
+      "rating": 4.6000000000000005,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Paneer Tikka Masala",
+      "slug": "paneer-tikka-masala",
+      "restaurant": "dum-co",
+      "category": "north-indian",
+      "description": "Charred paneer and capsicum simmered in a spiced tomato sauce.",
+      "image": "/food/paneer.jpg",
+      "price": 31900,
+      "originalPrice": 37900,
+      "veg": true,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.7,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Dal Makhani Thali",
+      "slug": "dal-makhani-thali",
+      "restaurant": "dum-co",
+      "category": "north-indian",
+      "description": "Slow-cooked black lentils, naan, jeera rice and a little pickle.",
+      "image": "/food/thali.jpg",
+      "price": 27900,
+      "originalPrice": 32900,
+      "veg": true,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.800000000000001,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Amritsari Chole & Kulcha",
+      "slug": "amritsari-chole-kulcha",
+      "restaurant": "dum-co",
+      "category": "north-indian",
+      "description": "Punjabi chickpeas, buttery stuffed kulcha and pickled onion.",
+      "image": "/food/thali.jpg",
+      "price": 24900,
+      "originalPrice": 29900,
+      "veg": true,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.4,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Mysore Masala Dosa",
+      "slug": "mysore-masala-dosa",
+      "restaurant": "banana-leaf",
+      "category": "south-indian",
+      "description": "Golden dosa with red garlic chutney, potato masala and sambar.",
+      "image": "/food/dosa.jpg",
+      "price": 18900,
+      "originalPrice": 22900,
+      "veg": true,
+      "available": true,
+      "featured": true,
+      "bestseller": true,
+      "rating": 4.5,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Ghee Roast Dosa",
+      "slug": "ghee-roast-dosa",
+      "restaurant": "banana-leaf",
+      "category": "south-indian",
+      "description": "Thin, crisp dosa roasted in ghee with coconut chutney and sambar.",
+      "image": "/food/dosa.jpg",
+      "price": 16900,
+      "originalPrice": 19900,
+      "veg": true,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.6000000000000005,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Idli & Filter Coffee",
+      "slug": "idli-filter-coffee",
+      "restaurant": "banana-leaf",
+      "category": "south-indian",
+      "description": "Three soft idlis with sambar, coconut chutney and a filter coffee.",
+      "image": "/food/idli.jpg",
+      "price": 14900,
+      "originalPrice": 17900,
+      "veg": true,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.7,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Podi Idli",
+      "slug": "podi-idli",
+      "restaurant": "banana-leaf",
+      "category": "south-indian",
+      "description": "Bite-size steamed idlis tossed with ghee and toasted lentil podi.",
+      "image": "/food/idli.jpg",
+      "price": 15900,
+      "originalPrice": 18900,
+      "veg": true,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.800000000000001,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Street-Style Hakka Noodles",
+      "slug": "street-style-hakka-noodles",
+      "restaurant": "high-street-wok",
+      "category": "chinese",
+      "description": "Wok-tossed noodles with shredded vegetables, spring onion and soy.",
+      "image": "/food/noodles.jpg",
+      "price": 22900,
+      "originalPrice": 27900,
+      "veg": true,
+      "available": true,
+      "featured": true,
+      "bestseller": false,
+      "rating": 4.4,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Chilli Garlic Chicken Noodles",
+      "slug": "chilli-garlic-chicken-noodles",
+      "restaurant": "high-street-wok",
+      "category": "chinese",
+      "description": "Chicken, red chilli, garlic and crunchy veg tossed over high heat.",
+      "image": "/food/wok.jpg",
+      "price": 26900,
+      "originalPrice": 31900,
+      "veg": false,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.5,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Schezwan Veg Noodles",
+      "slug": "schezwan-veg-noodles",
+      "restaurant": "high-street-wok",
+      "category": "chinese",
+      "description": "Spicy noodles with cabbage, peppers and a bold Schezwan sauce.",
+      "image": "/food/wok.jpg",
+      "price": 23900,
+      "originalPrice": 28900,
+      "veg": true,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.6000000000000005,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Ginger Chicken Stir-Fry",
+      "slug": "ginger-chicken-stir-fry",
+      "restaurant": "high-street-wok",
+      "category": "chinese",
+      "description": "Ginger-soy chicken and wok-fired greens served with tossed noodles.",
+      "image": "/food/noodles.jpg",
+      "price": 28900,
+      "originalPrice": 34900,
+      "veg": false,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.7,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Steamed Chicken Momos",
+      "slug": "steamed-chicken-momos",
+      "restaurant": "high-street-wok",
+      "category": "momos",
+      "description": "Six hand-folded chicken dumplings and a roasted chilli dip.",
+      "image": "/food/momos.jpg",
+      "price": 18900,
+      "originalPrice": 22900,
+      "veg": false,
+      "available": true,
+      "featured": true,
+      "bestseller": false,
+      "rating": 4.800000000000001,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Tandoori Paneer Momos",
+      "slug": "tandoori-paneer-momos",
+      "restaurant": "high-street-wok",
+      "category": "momos",
+      "description": "Charred paneer dumplings brushed with yoghurt and tandoori masala.",
+      "image": "/food/spicyMomos.jpg",
+      "price": 19900,
+      "originalPrice": 23900,
+      "veg": true,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.4,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Spinach & Corn Momos",
+      "slug": "spinach-corn-momos",
+      "restaurant": "high-street-wok",
+      "category": "momos",
+      "description": "Six juicy spinach and sweetcorn dumplings with garlic chilli sauce.",
+      "image": "/food/momos.jpg",
+      "price": 17900,
+      "originalPrice": 21900,
+      "veg": true,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.5,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Chilli Crispy Momos",
+      "slug": "chilli-crispy-momos",
+      "restaurant": "high-street-wok",
+      "category": "momos",
+      "description": "Crisped chicken dumplings tossed in chilli oil and toasted sesame.",
+      "image": "/food/spicyMomos.jpg",
+      "price": 20900,
+      "originalPrice": 24900,
+      "veg": false,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.6000000000000005,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Chicken Shawarma Roll",
+      "slug": "chicken-shawarma-roll",
+      "restaurant": "roll-room",
+      "category": "rolls",
+      "description": "Garlicky roast chicken, crunchy pickles and tahini inside flatbread.",
+      "image": "/food/rolls.jpg",
+      "price": 19900,
+      "originalPrice": 23900,
+      "veg": false,
+      "available": true,
+      "featured": true,
+      "bestseller": true,
+      "rating": 4.7,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Paneer Kathi Roll",
+      "slug": "paneer-kathi-roll",
+      "restaurant": "roll-room",
+      "category": "rolls",
+      "description": "Spiced paneer, sliced onion and mint chutney wrapped in flaky paratha.",
+      "image": "/food/shawarma.jpg",
+      "price": 17900,
+      "originalPrice": 21900,
+      "veg": true,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.800000000000001,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Double Egg Kathi Roll",
+      "slug": "double-egg-kathi-roll",
+      "restaurant": "roll-room",
+      "category": "rolls",
+      "description": "Double egg, peppers, onion and tangy masala in a soft paratha.",
+      "image": "/food/shawarma.jpg",
+      "price": 15900,
+      "originalPrice": 18900,
+      "veg": false,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.4,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Falafel Crunch Roll",
+      "slug": "falafel-crunch-roll",
+      "restaurant": "roll-room",
+      "category": "rolls",
+      "description": "Crisp falafel, hummus and pickles wrapped with a drizzle of tahini.",
+      "image": "/food/rolls.jpg",
+      "price": 19900,
+      "originalPrice": 23900,
+      "veg": true,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.5,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Spicy Penne Arrabbiata",
+      "slug": "spicy-penne-arrabbiata",
+      "restaurant": "crust-club",
+      "category": "pasta",
+      "description": "Penne in punchy tomato sauce with garlic, chilli and torn basil.",
+      "image": "/food/pasta.jpg",
+      "price": 28900,
+      "originalPrice": 34900,
+      "veg": true,
+      "available": true,
+      "featured": true,
+      "bestseller": false,
+      "rating": 4.6000000000000005,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Roasted Mushroom Alfredo",
+      "slug": "roasted-mushroom-alfredo",
+      "restaurant": "crust-club",
+      "category": "pasta",
+      "description": "Penne, roasted mushrooms and parmesan in a silky cream sauce.",
+      "image": "/food/creamyPasta.jpg",
+      "price": 32900,
+      "originalPrice": 39900,
+      "veg": true,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.7,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Chicken & Parmesan Penne",
+      "slug": "chicken-parmesan-penne",
+      "restaurant": "crust-club",
+      "category": "pasta",
+      "description": "Seared chicken over creamy penne with grated parmesan.",
+      "image": "/food/creamyPasta.jpg",
+      "price": 34900,
+      "originalPrice": 41900,
+      "veg": false,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.800000000000001,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Pink Sauce Penne",
+      "slug": "pink-sauce-penne",
+      "restaurant": "crust-club",
+      "category": "pasta",
+      "description": "Tomato and cream folded through penne with sweet bell peppers.",
+      "image": "/food/pasta.jpg",
+      "price": 29900,
+      "originalPrice": 35900,
+      "veg": true,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.4,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Warm Fudge Brownie",
+      "slug": "warm-fudge-brownie",
+      "restaurant": "sugar-steam",
+      "category": "desserts",
+      "description": "An eggless dark chocolate brownie served warm with vanilla ice cream.",
+      "image": "/food/dessert.jpg",
+      "price": 19900,
+      "originalPrice": 24900,
+      "veg": true,
+      "available": true,
+      "featured": true,
+      "bestseller": true,
+      "rating": 4.5,
+      "ratingCount": 12,
+      "options": []
+    },
+    {
+      "name": "Gulab Jamun",
+      "slug": "gulab-jamun",
+      "restaurant": "sugar-steam",
+      "category": "desserts",
+      "description": "Two milk dumplings soaked in warm cardamom and rose syrup.",
+      "image": "/food/jamun.jpg",
+      "price": 10900,
+      "originalPrice": 13900,
+      "veg": true,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.6000000000000005,
+      "ratingCount": 12,
+      "options": []
+    },
+    {
+      "name": "Chocolate Sundae",
+      "slug": "chocolate-sundae",
+      "restaurant": "sugar-steam",
+      "category": "desserts",
+      "description": "Chocolate ice cream, hot fudge, brownie crumbs and a cherry.",
+      "image": "/food/dessert.jpg",
+      "price": 17900,
+      "originalPrice": 21900,
+      "veg": true,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.7,
+      "ratingCount": 12,
+      "options": []
+    },
+    {
+      "name": "Cardamom Jamun Sundae",
+      "slug": "cardamom-jamun-sundae",
+      "restaurant": "sugar-steam",
+      "category": "desserts",
+      "description": "Warm gulab jamun served with vanilla ice cream and pistachios.",
+      "image": "/food/jamun.jpg",
+      "price": 15900,
+      "originalPrice": 19900,
+      "veg": true,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.800000000000001,
+      "ratingCount": 12,
+      "options": []
+    },
+    {
+      "name": "Mint Lime Cooler",
+      "slug": "mint-lime-cooler",
+      "restaurant": "sugar-steam",
+      "category": "beverages",
+      "description": "Fresh lime, mint, ice and a splash of sparkling water.",
+      "image": "/food/lemonade.jpg",
+      "price": 11900,
+      "originalPrice": 14900,
+      "veg": true,
+      "available": true,
+      "featured": true,
+      "bestseller": false,
+      "rating": 4.4,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Less ice",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "name": "Classic Cold Coffee",
+      "slug": "classic-cold-coffee",
+      "restaurant": "sugar-steam",
+      "category": "beverages",
+      "description": "Cold brewed coffee with milk and just enough sweetness.",
+      "image": "/food/coffee.jpg",
+      "price": 14900,
+      "originalPrice": 17900,
+      "veg": true,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.5,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Less ice",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "name": "Salted Caramel Cold Coffee",
+      "slug": "salted-caramel-cold-coffee",
+      "restaurant": "sugar-steam",
+      "category": "beverages",
+      "description": "Bold iced coffee with milk, caramel and a pinch of sea salt.",
+      "image": "/food/coffee.jpg",
+      "price": 17900,
+      "originalPrice": 21900,
+      "veg": true,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.6000000000000005,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Less ice",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "name": "Ginger Lemon Fizz",
+      "slug": "ginger-lemon-fizz",
+      "restaurant": "sugar-steam",
+      "category": "beverages",
+      "description": "A zingy lemon and ginger syrup topped with soda and mint.",
+      "image": "/food/lemonade.jpg",
+      "price": 13900,
+      "originalPrice": 16900,
+      "veg": true,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.7,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Less ice",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "name": "Avocado Harvest Bowl",
+      "slug": "avocado-harvest-bowl",
+      "restaurant": "green-assembly",
+      "category": "healthy",
+      "description": "Avocado, quinoa and crunchy seasonal vegetables with lime dressing.",
+      "image": "/food/greens.jpg",
+      "price": 33900,
+      "originalPrice": 39900,
+      "veg": true,
+      "available": true,
+      "featured": true,
+      "bestseller": false,
+      "rating": 4.800000000000001,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Grilled Chicken Garden Bowl",
+      "slug": "grilled-chicken-garden-bowl",
+      "restaurant": "green-assembly",
+      "category": "healthy",
+      "description": "Grilled chicken, quinoa, greens and a lemon-mustard dressing.",
+      "image": "/food/salad.jpg",
+      "price": 35900,
+      "originalPrice": 42900,
+      "veg": false,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.4,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Chickpea & Cucumber Bowl",
+      "slug": "chickpea-cucumber-bowl",
+      "restaurant": "green-assembly",
+      "category": "healthy",
+      "description": "Chickpeas, cucumbers, tomatoes and herbs with a creamy tahini dressing.",
+      "image": "/food/salad.jpg",
+      "price": 26900,
+      "originalPrice": 32900,
+      "veg": true,
+      "available": true,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.5,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "name": "Sesame Edamame Bowl",
+      "slug": "sesame-edamame-bowl",
+      "restaurant": "green-assembly",
+      "category": "healthy",
+      "description": "Edamame, avocado and greens over brown rice with sesame dressing.",
+      "image": "/food/greens.jpg",
+      "price": 29900,
+      "originalPrice": 35900,
+      "veg": true,
+      "available": false,
+      "featured": false,
+      "bestseller": false,
+      "rating": 4.6000000000000005,
+      "ratingCount": 12,
+      "options": [
+        {
+          "name": "Extra house dip",
+          "price": 2500
+        }
+      ]
+    }
+  ],
+  "coupons": [
+    {
+      "code": "QUICK20",
+      "kind": "percent",
+      "value": 20,
+      "minimum": 29900,
+      "cap": 10000,
+      "active": true,
+      "expires": null
+    },
+    {
+      "code": "SAVE75",
+      "kind": "fixed",
+      "value": 7500,
+      "minimum": 49900,
+      "cap": 0,
+      "active": true,
+      "expires": null
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+frontend/node_modules/
+frontend/.env.local
+.env
+uploads/
+frontend/dist/
+.env.*
+!.env.example
